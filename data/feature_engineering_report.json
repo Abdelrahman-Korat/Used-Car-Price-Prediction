@@ -1,0 +1,47 @@
+{
+    "stage": "Stage 06 \u2014 Feature Engineering",
+    "input_file": "/content/used_car_project/preprocessed_vehicles.csv",
+    "output_file": "/content/used_car_project/featured_vehicles.csv",
+    "original_rows": 285092,
+    "final_rows": 285092,
+    "original_columns": 23,
+    "final_columns": 33,
+    "new_features": [
+        "posting_year",
+        "posting_month",
+        "posting_dayofweek",
+        "posting_season",
+        "vehicle_age",
+        "odometer_per_year",
+        "is_new_vehicle",
+        "has_coordinates",
+        "has_images",
+        "has_model_information"
+    ],
+    "invalid_vehicle_ages_set_to_missing": 70,
+    "extreme_annual_mileage_set_to_missing": 4,
+    "missing_values_in_new_features": {
+        "posting_year": 0,
+        "posting_month": 0,
+        "posting_dayofweek": 0,
+        "posting_season": 0,
+        "vehicle_age": 529,
+        "odometer_per_year": 12567,
+        "is_new_vehicle": 529,
+        "has_coordinates": 0,
+        "has_images": 0,
+        "has_model_information": 0
+    },
+    "feature_statistics": {
+        "vehicle_age": {
+            "min": 0.0,
+            "median": 11.0,
+            "max": 100.0
+        },
+        "odometer_per_year": {
+            "median": 10346.916666666666,
+            "mean": 11630.838848222573
+        }
+    },
+    "target_used_for_feature_engineering": false
+}

@@ -1,0 +1,18 @@
+{
+    "model": "Random Forest Regressor",
+    "parameters": {
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "max_features": 0.7,
+        "random_state": 42
+    },
+    "training_time_seconds": 1984.4063289165497,
+    "validation_metrics": {
+        "Model": "Random Forest Regressor",
+        "MAE": 4452.746983497327,
+        "RMSE": 10532.21567816448,
+        "R2": 0.7304721519091891
+    }
+}

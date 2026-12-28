@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project datasets
+data/*.csv
+
+# Trained model files
+models/*.cbm
+models/*.joblib
+
+# Large prediction outputs
+results/*predictions.csv
+results/catboost_error_analysis.csv
+
+# Temporary files
+*.log
+.ipynb_checkpoints/

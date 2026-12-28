@@ -1,0 +1,25 @@
+{
+    "stage": "Stage 07 - Baseline Model",
+    "dataset_rows": 285092,
+    "total_features": 31,
+    "train_samples": 228073,
+    "test_samples": 57019,
+    "random_state": 42,
+    "test_size": 0.2,
+    "dummy_regressor": {
+        "Model": "Dummy Regressor (Median)",
+        "MAE": 11491.125431873586,
+        "RMSE": 21079.45046162402,
+        "R2": -0.06926116411693473
+    },
+    "linear_regression": {
+        "Model": "Linear Regression",
+        "MAE": 7198.561993971258,
+        "RMSE": 14258.640908532036,
+        "R2": 0.5107605292697754
+    },
+    "mae_improvement_percent": 37.355465862341056,
+    "rmse_improvement_percent": 32.357625098004995,
+    "dummy_training_time_seconds": 0.006940126419067383,
+    "linear_training_time_seconds": 20.402827739715576
+}

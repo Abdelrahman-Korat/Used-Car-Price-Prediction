@@ -1,0 +1,16 @@
+{
+    "model": "Decision Tree Regressor",
+    "parameters": {
+        "max_depth": 15,
+        "min_samples_split": 50,
+        "min_samples_leaf": 20,
+        "random_state": 42
+    },
+    "training_time_seconds": 24.084429502487183,
+    "validation_metrics": {
+        "Model": "Decision Tree Regressor",
+        "MAE": 5297.207294628871,
+        "RMSE": 11620.129548741479,
+        "R2": 0.671915210966204
+    }
+}

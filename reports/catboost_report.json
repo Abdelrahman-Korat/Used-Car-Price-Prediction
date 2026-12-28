@@ -1,0 +1,24 @@
+{
+    "model": "CatBoostRegressor",
+    "training_time_seconds": 788.113379240036,
+    "best_iteration": 999,
+    "MAE": 4014.590093569186,
+    "RMSE": 8824.668564329177,
+    "R2": 0.8107826471858067,
+    "categorical_features": [
+        "manufacturer",
+        "model",
+        "condition",
+        "cylinders",
+        "fuel",
+        "title_status",
+        "transmission",
+        "drive",
+        "type",
+        "paint_color",
+        "seller_type",
+        "state",
+        "region",
+        "posting_season"
+    ]
+}
